@@ -24,7 +24,7 @@ mutagen
 requests
 websockets
 websocket
-# pedalboard
+pedalboard
 psutil
 sphinx
 pywin32; sys_platform == 'win32'
@@ -64,5 +64,6 @@ xmltodict
 pymupdf
 ruff
 # mitmproxy
-# pydantic-ai
+pydantic-ai
 pdbpp
+beeware

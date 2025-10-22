@@ -66,3 +66,4 @@ ruff
 mitmproxy
 pydantic-ai
 pdbpp
+beeware

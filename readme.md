@@ -1,4 +1,4 @@
-# Python Jupyterlab, Geopython and friends "requirements.txt" for Windows 11 and/or WSL2 #
+# Python, Jupyterlab, Geopython and friends "requirements.txt" for Windows 11 and/or WSL2 #
 
 This repo allows me (and you) to quickly setup a Jupyterlab with Geopandas environment on Windows from a requirements.txt file with pip. 
 It also installs a bunch of other things, from well known modules like pytest and FastAPI to underexposed gems like ftfy, glom or tqdm - mainly everything I need to have with me to setup a Python environment offline.
@@ -16,13 +16,13 @@ It also installs a bunch of other things, from well known modules like pytest an
 
 Install Python 3.13
 ---------------------------
-Get it from https://www.python.org/ - as of 2025-10-08 it's version 3.13.8.
+Get it from https://www.python.org/ - as of 2025-10-14 it's version 3.13.9.
 
 Install it for all users if you can, if not, just for you.
 
 Go with the defaults. (Do not select to add it on the Path, it's not necessary)
 
-👉 Python 3.14 was released 2025-10-07. Since not all libraries support it yet, there's a `requirements_314.txt` with what's installable with the others commented out. Over the next weeks I'll retry and add back what works.
+👉 Python 3.14 was released 2025-10-07. Since not all library dependencies support it yet, there's a `requirements_314.txt` with what's installable with the others commented out. Over the next weeks I'll retry and add back what works.
 
 
 Create a virtual directory
