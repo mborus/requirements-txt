@@ -14,15 +14,13 @@ It also installs a bunch of other things, from well known modules like pytest an
 
 # Instructions #
 
-Install Python 3.13
+Install Python 3.14
 ---------------------------
-Get it from https://www.python.org/ - as of 2025-10-14 it's version 3.13.9.
+Get it from https://www.python.org/ - as of 2026-01-06 it's version 3.14.2.
 
 Install it for all users if you can, if not, just for you.
 
 Go with the defaults. (Do not select to add it on the Path, it's not necessary)
-
-👉 Python 3.14 was released 2025-10-07. Since not all library dependencies support it yet, there's a `requirements_314.txt` with what's installable with the others commented out. Over the next weeks I'll retry and add back what works.
 
 
 Create a virtual directory
@@ -76,7 +74,7 @@ I assume you have a working Python install for Python3.13 that can create venvs 
 
 You will run into smaller problems, though. For example starting Jupyter will throw a confusing error instead of starting your browser and you need to manually paste the link into your browser.
 
-Note: I tested it on WSL2/Ubuntu 20.04.06 LTS, installed using pip. 
+Note: I tested it on WSL2/Ubuntu 20.04.06 LTS, installed using pip. It's not tested with Python 3.14
 
 
 ❌📶 Offline use 
