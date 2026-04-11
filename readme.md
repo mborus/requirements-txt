@@ -16,7 +16,7 @@ It also installs a bunch of other things, from well known modules like pytest an
 
 Install Python 3.14
 ---------------------------
-Get it from https://www.python.org/ - as of 2026-01-06 it's version 3.14.2.
+Get it from https://www.python.org/ - as of 2026-04-11 it's version 3.14.4.
 
 Install it for all users if you can, if not, just for you.
 
@@ -70,11 +70,11 @@ WSL2/Ubuntu use
 --------------------
 The script should also work with the Windows Subsystem for Linux to install everything.
 
-I assume you have a working Python install for Python3.13 that can create venvs and use pip to install.
+I assume you have a working Python install for Python3.14 that can create venvs and use pip or uv to install.
 
 You will run into smaller problems, though. For example starting Jupyter will throw a confusing error instead of starting your browser and you need to manually paste the link into your browser.
 
-Note: I tested it on WSL2/Ubuntu 20.04.06 LTS, installed using pip. It's not tested with Python 3.14
+Note: I tested it on WSL2/Ubuntu 20.04.06 LTS, installed using uv.
 
 
 ❌📶 Offline use 
@@ -106,3 +106,4 @@ Because of that there's also a frozen version of the requirements.txt file calle
 Usage of uv instead of pip
 --------------------------
 As of 2024-11-04, uv doesn't support downloading. It does support installing from the downloads. To speed up things a lot, your can manually install uv at the destination before using uv to install the rest. It worked great on Windows, on WSL2/Ubuntu uv crashed with a thread error.
+
