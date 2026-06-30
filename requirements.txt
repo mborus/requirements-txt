@@ -67,3 +67,4 @@ mitmproxy
 pydantic-ai
 pdbpp
 beeware
+python-stdnum
