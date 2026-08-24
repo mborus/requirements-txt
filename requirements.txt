@@ -68,3 +68,4 @@ pydantic-ai
 pdbpp
 beeware
 python-stdnum
+ipywidgets
