@@ -16,7 +16,7 @@ It also installs a bunch of other things, from well known modules like pytest an
 
 Install Python 3.14
 ---------------------------
-Get it from https://www.python.org/ - as of 2026-04-11 it's version 3.14.4.
+Get it from https://www.python.org/ - as of 2026-08-24 it's version 3.14.6.
 
 Install it for all users if you can, if not, just for you.
 
