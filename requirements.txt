@@ -63,6 +63,7 @@ aiosmtpd
 xmltodict
 pymupdf
 ruff
+marimo
 mitmproxy
 pydantic-ai
 pdbpp
