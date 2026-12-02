@@ -71,3 +71,5 @@ beeware
 python-stdnum
 ipywidgets
 diskcache-oxide
+ty
+bgt

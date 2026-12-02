@@ -14,9 +14,9 @@ It also installs a bunch of other things, from well known modules like pytest an
 
 # Instructions #
 
-Install Python 3.14
+Install Python 3.15
 ---------------------------
-Get it from https://www.python.org/ - as of 2026-08-24 it's version 3.14.6.
+Get it from https://www.python.org/ - as of 2026-12-02 it's version 3.15.2.
 
 Install it for all users if you can, if not, just for you.
 
@@ -105,5 +105,5 @@ Because of that there's also a frozen version of the requirements.txt file calle
 
 Usage of uv instead of pip
 --------------------------
-As of 2024-11-04, uv doesn't support downloading. It does support installing from the downloads. To speed up things a lot, your can manually install uv at the destination before using uv to install the rest. It worked great on Windows, on WSL2/Ubuntu uv crashed with a thread error.
+As of 2024-11-04, uv doesn't support downloading. It does support installing from the downloads. To speed up things a lot, your can manually install uv at the destination before using uv to install the rest. It worked great on Windows, on WSL2/Ubuntu uv crashed with a thread error. Uv is also fine to install python itself.
 
