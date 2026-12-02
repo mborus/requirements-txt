@@ -70,3 +70,4 @@ pdbpp
 beeware
 python-stdnum
 ipywidgets
+diskcache-oxide
